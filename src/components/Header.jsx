@@ -14,7 +14,7 @@ export function Header({
         <div className="logo-section">
           <TrendingUp size={40} strokeWidth={2} />
           <div>
-            <h1>NEXUS CAPITAL AI</h1>
+            <h1>CREDORA CAPITAL AI</h1>
             <p className="tagline">Advanced Financial Intelligence Platform</p>
           </div>
         </div>
